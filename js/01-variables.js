@@ -27,3 +27,22 @@ console.log(taiga);
 document.writeln("<p>" +taiga+ "</p>");
 document.writeln(taiga);
 document.writeln("un nuevo texto");
+
+let curso = 'fullstack MERN '
+
+document.writeln('<br> '+curso)
+
+curso = 'NextJs ' // string (es texto)
+
+document.writeln('<br> '+curso)
+
+const year = 2025 //number (es numero)
+
+// solicitar al usuario su nombre y saludarlo por pantalla
+
+const nombreUsuario = prompt("ingrese su nombre")
+
+console.log(nombreUsuario)
+
+document.writeln('<br> bienvenido '+nombreUsuario)
+document.writeln(`<br> hola ${nombreUsuario} `)
