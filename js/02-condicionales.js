@@ -26,8 +26,17 @@ if(condicion){
 const edad = parseInt(prompt("ingresa tu edad"))
 console.log(edad)
 
-if ( edad >= 18){
+console.log(isNaN('hola'))
+console.log(isNaN('18'))
+console.log(isNaN(18))
+
+if(isNaN(edad)){
+    document.writeln("edad no válida")
+}else{
+    //acá estoy seguro de que estoy trabajando con un número
+    if ( edad >= 18){
     document.writeln("Sos mayor de edaddd")
 }else{
     document.writeln("Sos menor de edaddd")
 } 
+}
