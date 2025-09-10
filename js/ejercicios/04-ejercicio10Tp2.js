@@ -4,14 +4,14 @@ const filas = parseInt(prompt("ingresa la cantinad de filas que quieras"))
 const columnas = parseInt(prompt("ingresa la cantinad de columnas que quieras"))
 let total = filas * columnas
 
-document.writeln(`    <table class="table table-striped-columns">
-        <tbody>`)
+document.writeln(`<table class="table table-striped-columns"> <tbody>`)
 
 for(let indiceFilas = 1; indiceFilas <= filas ;indiceFilas ++){
 document.writeln(`<tr>`)
     for(indiceColumnas = 1 ; indiceColumnas <= columnas ; indiceColumnas++){
         document.writeln(`<td>${total--}</td>`)
     }
+    // total-- ; total - 1
 
 document.writeln(`</tr>`)
 }
